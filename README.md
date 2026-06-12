@@ -8,7 +8,7 @@ Este projeto consiste em um sistema desenvolvido em Java para calcular o imposto
 
 \## 🛠️ Tecnologias Utilizadas
 
-\- Java 17 (ou a versão que você usou)
+\- Java 17
 
 \- Eclipse IDE
 
